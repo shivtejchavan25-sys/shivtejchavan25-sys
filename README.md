@@ -59,16 +59,6 @@ shivtej = {
 
 ---
 
-### 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=shivtejchavan25-sys&theme=radical&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
 ### 📈 Contribution Graph
 
 [![Shivtej's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=shivtejchavan25-sys&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
