@@ -63,7 +63,7 @@ shivtej = {
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=shivtejchavan25-sys&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=shivtejchavan25-sys&theme=radical&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
